@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API代理加盟平台 - 轻松开启您的商业旅程</title>
+    <meta name="description" content="成为我们的专属代理，无需复杂部署，只需提供域名即可开启企业级API代理商务。支持300+大模型，丰厚分成，轻松获利！">
+    <meta name="keywords" content="API代理,代理加盟,AI大模型,商业合作,在线赚钱">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-rocket"></i>
+                <span>API代理平台</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">首页</a>
+                <a href="#features" class="nav-link">特色优势</a>
+                <a href="#process" class="nav-link">加盟流程</a>
+                <a href="#profit" class="nav-link">盈利模式</a>
+                <a href="#testimonials" class="nav-link">成功案例</a>
+                <a href="#contact" class="nav-link">联系我们</a>
+                <button class="btn-primary" onclick="openModal()">立即加盟</button>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主横幅区域 -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    成为我们的专属代理
+                    <span class="highlight">轻松开启您的商业旅程</span>
+                </h1>
+                <p class="hero-subtitle">
+                    无需复杂的云服务部署，支持渠道、备货问题<br>
+                    只需提供域名，按教程配置，即可轻松开启企业级API代理商业务
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">300+</div>
+                        <div class="stat-label">大模型接入</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10000+</div>
+                        <div class="stat-label">活跃用户</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label">服务可用性</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="openModal()">
+                        <i class="fas fa-rocket"></i>
+                        立即咨询加盟
+                    </button>
+                    <button class="btn btn-secondary btn-large" onclick="scrollTo('#features')">
+                        <i class="fas fa-play"></i>
+                        了解更多
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色优势 -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>为什么选择我们？</h2>
+                <p>无缝对接300+大模型，提供优质服务，让您轻松获得丰厚收益</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>简易设置</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 只需提供一个域名</li>
+                        <li><i class="fas fa-check"></i> 无需部署API</li>
+                        <li><i class="fas fa-check"></i> 无需寻找支付渠道</li>
+                        <li><i class="fas fa-check"></i> 无提现、支付手续费</li>
+                        <li><i class="fas fa-check"></i> 无需备号、备货</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>完全定制化</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 可定制价格、首页、教程</li>
+                        <li><i class="fas fa-check"></i> 自定义Logo、公告等</li>
+                        <li><i class="fas fa-check"></i> 灵活的预设首页</li>
+                        <li><i class="fas fa-check"></i> 支持站长部署的所有功能</li>
+                        <li><i class="fas fa-check"></i> 仅需一个域名即可创建</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>安全可靠</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 企业级安全保障</li>
+                        <li><i class="fas fa-check"></i> 24/7技术支持</li>
+                        <li><i class="fas fa-check"></i> 数据加密传输</li>
+                        <li><i class="fas fa-check"></i> 稳定的服务器集群</li>
+                        <li><i class="fas fa-check"></i> 专业运维团队</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>丰厚收益</h3>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 用户充值分成</li>
+                        <li><i class="fas fa-check"></i> 系统自动结算</li>
+                        <li><i class="fas fa-check"></i> 利润全额可随时提现</li>
+                        <li><i class="fas fa-check"></i> 透明的收益计算</li>
+                        <li><i class="fas fa-check"></i> 多种盈利模式</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 加盟流程 -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>加盟流程</h2>
+                <p>简单三步，快速开启您的代理业务</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>咨询合作</h3>
+                        <p>联系我们的专业顾问，了解详细的合作政策和收益模式</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>提供域名</h3>
+                        <p>准备您的域名，我们将为您配置DNS和SSL证书</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>推广获利</h3>
+                        <p>开始推广您的代理网站，享受用户充值带来的丰厚分成</p>
+                    </div>
+                </div>
+            </div>
+            <div class="detailed-steps">
+                <h3>详细设置步骤</h3>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h4>申请审核</h4>
+                        <p>申请并获得管理员批准即可开始配置</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>准备域名</h4>
+                        <p>购买或使用已有域名，并在代理设置中配置</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4>DNS配置</h4>
+                        <p>在域名服务商添加CNAME记录，指向我们的服务器</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h4>SSL配置</h4>
+                        <p>提供域名给管理员以配置SSL证书</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4>完成设置</h4>
+                        <p>访问域名即可看到代理站点</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 盈利模式 -->
+    <section id="profit" class="profit">
+        <div class="container">
+            <div class="section-header">
+                <h2>盈利模式</h2>
+                <p>多种盈利方式，让您的收益最大化</p>
+            </div>
+            <div class="profit-modes">
+                <div class="profit-card">
+                    <div class="profit-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>直接充值模式</h3>
+                    <div class="profit-formula">
+                        <h4>分成计算公式：</h4>
+                        <div class="formula">（售价 - 成本价）-（售价 - 成本价）× 抽成</div>
+                        <div class="example">
+                            <h5>示例：</h5>
+                            <p>以10元/1刀的价格卖出1刀：</p>
+                            <p>代理可得分成：(10-拿货价)-(10-拿货价)×0.1 元</p>
+                        </div>
+                    </div>
+                    <div class="profit-note">
+                        <i class="fas fa-info-circle"></i>
+                        <span>代理设置的价格必须高于成本1.11倍</span>
+                    </div>
+                </div>
+                <div class="profit-card">
+                    <div class="profit-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>余额划转模式</h3>
+                    <div class="profit-formula">
+                        <h4>分成计算公式：</h4>
+                        <div class="formula">售价 - 售价 × 抽成</div>
+                        <div class="example">
+                            <h5>示例：</h5>
+                            <p>以10元/1刀的价格卖出1刀：</p>
+                            <p>代理可得分成：10 - 10×0.1 = 9 元</p>
+                        </div>
+                    </div>
+                    <div class="profit-note">
+                        <i class="fas fa-info-circle"></i>
+                        <span>代理的余额必须大于用户的充值金额</span>
+                    </div>
+                </div>
+            </div>
+            <div class="profit-info">
+                <div class="profit-highlight">
+                    <i class="fas fa-percentage"></i>
+                    <div>
+                        <h4>系统抽成：10%</h4>
+                        <p>透明的抽成比例，让您清楚了解每笔收益</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 适合人群 -->
+    <section class="target-audience">
+        <div class="container">
+            <div class="section-header">
+                <h2>适合人群</h2>
+                <p>无论您是学生、上班族还是自由职业者，都能找到适合的盈利方式</p>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>大学生</h3>
+                    <p>时间充裕，希望通过推广活动增加收入，以负担部分生活费和娱乐支出。</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>兼职或副业</h3>
+                    <p>不需大量时间投入，只需在业务条件允许时推广，即可轻松赚取额外收入。</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>自媒体从业者</h3>
+                    <p>拥有一定的粉丝基础，只需在文章或社交账号上挂链接，即可轻松获得额外收益。</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>自由职业者</h3>
+                    <p>拥有大量空闲时间，仅通过参与推广活动，即可轻松增加额外收入。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功案例 -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>他们已经赚到了</h2>
+                <p>真实的代理商收益案例，见证平台的盈利能力</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>张同学</h4>
+                        <p class="testimonial-role">大学生</p>
+                        <p class="testimonial-earning">已赚取 <span>3000+</span></p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>李女士</h4>
+                        <p class="testimonial-role">中学教师</p>
+                        <p class="testimonial-earning">已赚取 <span>4000+</span></p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>刘先生</h4>
+                        <p class="testimonial-role">电商从业者</p>
+                        <p class="testimonial-earning">已赚取 <span>3000+</span></p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>郑先生</h4>
+                        <p class="testimonial-role">自媒体</p>
+                        <p class="testimonial-earning">已赚取 <span>5000+</span></p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>周先生</h4>
+                        <p class="testimonial-role">科研从业者</p>
+                        <p class="testimonial-earning">已赚取 <span>6000+</span></p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>王女士</h4>
+                        <p class="testimonial-role">小红书博主</p>
+                        <p class="testimonial-earning">已赚取 <span>5000+</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>联系我们</h2>
+                <p>专业团队为您提供一对一咨询服务</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-weixin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>微信咨询</h4>
+                            <p>微信号：<strong>ycyjgl3</strong></p>
+                            <p>扫码添加微信咨询</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>服务时间</h4>
+                            <p>周一至周日</p>
+                            <p>9:00 - 21:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>技术支持</h4>
+                            <p>24/7 在线支持</p>
+                            <p>专业技术团队</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="qr-code">
+                    <div class="qr-placeholder">
+                        <i class="fab fa-weixin"></i>
+                        <p>扫码添加微信</p>
+                        <p>获取专业咨询</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-rocket"></i>
+                        <span>API代理平台</span>
+                    </div>
+                    <p>专业的API代理服务平台，助您轻松开启商业旅程</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#features">特色优势</a></li>
+                        <li><a href="#process">加盟流程</a></li>
+                        <li><a href="#profit">盈利模式</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>服务支持</h4>
+                    <ul>
+                        <li><a href="#">技术文档</a></li>
+                        <li><a href="#">常见问题</a></li>
+                        <li><a href="#">在线客服</a></li>
+                        <li><a href="#">意见反馈</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#">公司介绍</a></li>
+                        <li><a href="#">服务条款</a></li>
+                        <li><a href="#">隐私政策</a></li>
+                        <li><a href="#">免责声明</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 API代理平台. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 代理申请弹窗 -->
+    <div id="applicationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>代理加盟申请</h3>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <form class="application-form" id="applicationForm">
+                <div class="form-group">
+                    <label for="name">姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">联系电话 *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="wechat">微信号 *</label>
+                    <input type="text" id="wechat" name="wechat" required>
+                </div>
+                <div class="form-group">
+                    <label for="domain">准备使用的域名</label>
+                    <input type="text" id="domain" name="domain" placeholder="例如：api.example.com">
+                </div>
+                <div class="form-group">
+                    <label for="experience">相关经验</label>
+                    <select id="experience" name="experience">
+                        <option value="">请选择</option>
+                        <option value="student">大学生</option>
+                        <option value="parttime">兼职/副业</option>
+                        <option value="media">自媒体从业者</option>
+                        <option value="freelancer">自由职业者</option>
+                        <option value="other">其他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="promotion">推广渠道</label>
+                    <textarea id="promotion" name="promotion" placeholder="请描述您计划的推广方式和渠道"></textarea>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <span class="checkmark"></span>
+                        我已阅读并同意 <a href="#">《代理合作协议》</a> 和 <a href="#">《隐私政策》</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">提交申请</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
